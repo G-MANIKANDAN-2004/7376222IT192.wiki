@@ -10,3 +10,14 @@ INPUT
 
  OUTPUT IS
 ![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/f86582ad-9b2a-4065-85cd-1c83b3e229f9)
+
+STEP 3 : Third step is create a folder in  mean stack folder name is 2_angular
+         1. command is npm install -g @angular/cli
+         2. command is ng version
+         3. ng new 7376222IT192 (this command is create folder )
+         4. create a all folder in 7376222IT192 create many file in 2_angular folder
+INPUT FOR THIS SETP:
+                   
+OUTPUT FOR THI CODE:
+                    
+![Screenshot 2023-12-10 094031](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/092dd1ed-8580-4d03-80f2-f2e05696d334)
