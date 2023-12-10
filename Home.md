@@ -16,8 +16,21 @@ STEP 3 : Third step is create a folder in  mean stack folder name is 2_angular
          2. command is ng version
          3. ng new 7376222IT192 (this command is create folder )
          4. create a all folder in 7376222IT192 create many file in 2_angular folder
+
 INPUT FOR THIS SETP:
                    
 OUTPUT FOR THI CODE:
                     
 ![Screenshot 2023-12-10 094031](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/092dd1ed-8580-4d03-80f2-f2e05696d334)
+
+STEP 4 : Fourth step again create a mean stack in 4_express 
+         1. command is
+
+INPUT FOR THIS STEP : 
+                
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/3289dca2-1fa0-40fa-b3a6-0d1e71b7052f)
+
+OUTPUT FOR THIS CODE : 
+       
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/3f2aba97-a1e4-4faa-9ec0-0f702f43756d)
+
