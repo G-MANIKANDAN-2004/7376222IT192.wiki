@@ -53,4 +53,17 @@ OUTPUT FOR THIS STEP SCREEN SHOT
 
 ![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/275e5d65-2d6b-434c-a55d-49ebd0045705)
  
+STEP 7: 
+1. Create a first data base command is db.createCollection("first_collection_7376222IT192")
+
+OUTPUT FOR THIS COMMAND IS : 
+
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/e07cf163-4593-4ae3-8a2a-41fc5184353e)
+
+2. Second command is db.first_collection_7376222IT192.insertOne({Name:"Manikandan G",Reg_number: "7376222IT192"});
+
+OUTPUT FOR THIS COMMAND IS : 
+
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/b601e595-0999-456f-8cc1-669a3fb49853)
+
  
