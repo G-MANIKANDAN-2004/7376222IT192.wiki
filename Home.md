@@ -40,8 +40,17 @@ STEP 5 : Download the git application and install the git app
 ![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/9b3a837f-3d6f-49f0-839b-0c4649c8b4b3)
 
 STEP 6 :
-       Six step is download Mango DB Community Server 
+      1.  Six step is download Mango DB Community Server 
 
-OUTPUT FOR THIS STEP SCREEN SHO
+OUTPUT FOR THIS STEP SCREEN SHOT
 ![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/5bc65d2f-eb9d-40e0-8889-667bc495f725)
+
+2. And after download I will start the install and add the screen shot
+
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/a8cddd30-14f8-4819-aa4a-d0f007fd0915)
+
+3. And again download the Mongo db compass and after download start the install
+
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/275e5d65-2d6b-434c-a55d-49ebd0045705)
+ 
  
