@@ -4,26 +4,24 @@ STEP 1: FIRST STEP go to chrome tab download node.js and install in laptop and c
 
 ![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/7482f188-7e27-4987-9fa6-37ee88ca3704)
 
-STEP 2: Second step is create a folder in the pc folder name is mean stack and again create a folder in mean stack folder name 1_nodes and write a code and run the code command in (node ./index.js)
+STEP 2: Second step is create a folder in the pc folder name is mean stack and again create a folder inside mean stack folder name 1_nodes and write a code and run the code command in (node ./index.js)
 INPUT
 ![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/cf44acf9-b88e-45d8-9286-c218cd1ae0de)
 
  OUTPUT IS
 ![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/f86582ad-9b2a-4065-85cd-1c83b3e229f9)
 
-STEP 3 : Third step is create a folder in  mean stack folder name is 2_angular
+STEP 3 : Third step is create a folder inside the mean stack folder name is 2_angular
          1. command is npm install -g @angular/cli
          2. command is ng version
          3. ng new 7376222IT192 (this command is create folder )
          4. create a all folder in 7376222IT192 create many file in 2_angular folder
-
-INPUT FOR THIS SETP:
                    
 OUTPUT FOR THI CODE:
                     
 ![Screenshot 2023-12-10 094031](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/092dd1ed-8580-4d03-80f2-f2e05696d334)
 
-STEP 4 : Fourth step again create a mean stack in 4_express 
+STEP 4 : Fourth step again create a inside the mean stack in 4_express 
          1. command is
 
 INPUT FOR THIS STEP : 
