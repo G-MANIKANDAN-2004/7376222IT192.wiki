@@ -92,5 +92,23 @@ OUTPUT FOR CODE IS
 STEP 4 : Create the folder name config inside the app folder and create the file inside the config 
 
 ![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/1b3d0e42-8910-4171-8f23-7682fe10304c)
+
+STEP 5 : Create all folder inside the nodejs-express-mongodb folder .I write the all folder name.
+              1. Main folder name is nodejs-express-mongodb
+              2. App
+              3. config
+              4. controllers
+              5. models
+              6. routes
+after create all folder and create files add the screen shot.
+
+OUTPUT FOR THIS STEP IS : 
+
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/cdb1ebfb-704c-48ff-9a1c-93037b3b2da2)SS
  
- 
+ STEP 6 : Create all folder and create all files after creation is run the server.js file
+
+OUTPUT FOR THIS STEP IS : 
+
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/d71939b9-e37f-49ea-b70c-80ee3b133bad)
+
