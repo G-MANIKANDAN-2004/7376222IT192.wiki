@@ -91,5 +91,8 @@ OUTPUT FOR CODE IS
 ![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/f00bf41d-fa3a-4281-bdb7-357852cceeca)
  
 
+STEP 4 : Create the folder name config inside the app folder and create the file inside the config 
 
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/1b3d0e42-8910-4171-8f23-7682fe10304c)
+ 
  
