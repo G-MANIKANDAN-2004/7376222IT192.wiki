@@ -108,7 +108,10 @@ OUTPUT FOR THIS STEP IS :
  
  STEP 6 : Create all folder and create all files after creation is run the server.js file
 
-OUTPUT FOR THIS STEP IS : 
+INPUT FOR THIS STEP IS : 
 
 ![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/d71939b9-e37f-49ea-b70c-80ee3b133bad)
 
+OUTPUT FOR THIS CODE IS : 
+
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/7c5e6673-ae61-44b7-84bc-278a57ef3d69)
