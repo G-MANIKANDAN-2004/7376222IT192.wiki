@@ -115,3 +115,20 @@ INPUT FOR THIS STEP IS :
 OUTPUT FOR THIS CODE IS : 
 
 ![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/7c5e6673-ae61-44b7-84bc-278a57ef3d69)
+
+STEP 7 : run the postman tool
+
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/00b9726c-e24c-4fa1-8083-85c967d9d00b)
+
+STEP 8 :  Run the post man send localhost:8080 click the send
+
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/f32a5986-2e78-44bb-8989-27006ee919f8)
+
+Add title and send
+
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/2001e710-bf53-4e3f-a066-9d2a800ce5f7)
+
+Finally link the mongodb Compass
+
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/f5b67da7-1142-42f2-a212-31e265bc77e8)
+
