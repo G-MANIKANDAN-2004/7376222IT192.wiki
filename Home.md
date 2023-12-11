@@ -34,7 +34,14 @@ OUTPUT FOR THIS CODE :
        
 ![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/3f2aba97-a1e4-4faa-9ec0-0f702f43756d)
 
-STEP 4 : Download the git application and install the git app 
+STEP 5 : Download the git application and install the git app 
  OUTPUT FOR THIS SCREEN SHOT : 
      
 ![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/9b3a837f-3d6f-49f0-839b-0c4649c8b4b3)
+
+STEP 6 :
+       Six step is download Mango DB Community Server 
+
+OUTPUT FOR THIS STEP SCREEN SHO
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/5bc65d2f-eb9d-40e0-8889-667bc495f725)
+ 
