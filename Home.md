@@ -66,5 +66,30 @@ OUTPUT FOR THIS COMMAND IS :
 
 ![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/18990b82-edcf-4a22-ab39-24832e1481f9)
 
+ASSGINMENT 2
+
+STEP 1:
+1. Download the postman tool and install the postman tool
+
+STEP 2 : CREATE THE folder name is nodejs-express-mongodb
+         1. First Command  npm init
+         OUTPUT FOR THIS COMMAND IS : 
+ 
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/a680184b-ab4f-4ff9-b769-f9cf7a783d87)
+
+2. Second command is  npm install express mongoose cors --save
+
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/aa5b90e8-5956-4bcb-9a58-35a9cf7421d0)
+
+STEP 3 : Create the file name server.js and copy the code chrome website
+
+INPUT 
+
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/bde5b194-bc2b-4c62-a761-0fd178b3604d)
+
+OUTPUT FOR CODE IS
+![image](https://github.com/G-MANIKANDAN-2004/7376222IT192/assets/152359311/f00bf41d-fa3a-4281-bdb7-357852cceeca)
+ 
+
 
  
